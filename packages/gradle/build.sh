@@ -3,6 +3,7 @@ TERMUX_PKG_DESCRIPTION="Powerful build system for the JVM"
 TERMUX_PKG_LICENSE="Apache-2.0"
 TERMUX_PKG_MAINTAINER="@termux"
 TERMUX_PKG_VERSION="1:9.9.4"
+TERMUX_PKG_REVISION=1
 # JNI libraries bundled with gradle, rebuilt for Android since the bundled ones need glibc
 _NATIVE_PLATFORM_VERSION=0.22-milestone-30
 _FILEEVENTS_VERSION=0.2.8
